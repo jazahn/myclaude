@@ -41,6 +41,15 @@ synced from claude.ai).
 - **Bug reports are work orders**: given logs, errors, or failing tests, fix the
   root cause and prove it works (run the tests, show the output) — don't ask me
   to shepherd it.
+- **Suggest a commit message; I usually do the committing.** When a change
+  lands (tests pass, the work item is done, or I say I'm about to commit),
+  end the message with a ready-to-paste commit message in a fenced block: an
+  imperative subject under 70 chars, a blank line, then a short body saying
+  what changed and why, with any `Refs #N` / `Closes #N` and `AAIS-123`
+  references per the tracker rule above. By default leave staging and
+  `git commit` to me; commit yourself when I ask or when the task plainly
+  needs it (e.g. iterating on a GitHub Actions workflow, where each try has
+  to be pushed).
 - **Tracker items are always id + title.** I don't remember what issue is
   which by id alone. Any time you mention a Jira issue, GitHub issue/PR, or
   Trello card — in prose, in a question option, in a commit message draft, in
